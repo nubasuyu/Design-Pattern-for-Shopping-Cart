@@ -1,0 +1,11 @@
+{
+  "name": "shopping-cart-exercise",
+  "version": "1.0.0",
+  "description": "Procedural → Module Pattern refactoring exercise",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node test.js",
+    "procedural": "node -e \"require('./procedural/cart.js')\"",
+    "refactored": "node -e \"require('./refactored/cart-module.js')\""
+  }
+}
